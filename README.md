@@ -36,11 +36,11 @@ I chose the column chart to test whether adding a scale would help.
 
 **Before: no value axis**
 
-![Column chart without a value axis](phase1/column_noaxis.png)
+![Column chart without a value axis](phase_1/column_noaxis.png)
 
 **After: axis and gridlines added**
 
-![Column chart with axis and gridlines](phase1/column_axis.png)
+![Column chart with axis and gridlines](phase_1/column_axis.png)
 
 ## Part 2: Ratings by genre
 
