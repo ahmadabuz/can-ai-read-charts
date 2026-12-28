@@ -4,16 +4,19 @@ A small experiment on how chart design and prompt wording affect
 DeepSeek's reading of charts.
 
 ## Data
-Movie dataset: [add source link]
+Movie dataset: https://huggingface.co/datasets/Pablinho/movies-dataset
 
 I used the 1,000 most popular movies, grouped by first-listed genre:
 Action, Animation, Horror, Drama and Adventure.
 
 ## Method
 - Charts made in Power BI
-- DeepSeek chat, December 2026, Search and DeepThink off
+- Model: DeepSeek-V4.1-Flash-1017 in DeepSeek chat
+- Tested in December 2026, with Search and DeepThink off
 - Each test run 3 times, each in a new chat
 - Score: average absolute difference from the true value
+
+All 21 answers are in the [DeepSeek answers](DeepSeek%20answers) folder.
 
 ## Part 1: Simple charts
 
@@ -31,6 +34,14 @@ from the score.
 | Column, no value axis | 7.2 |
 | Pie | 6.5 |
 | Column, with axis and gridlines | 1.4 |
+
+**Treemap**
+
+![Treemap of five movie genres](phase1/treemap.png)
+
+**Pie chart**
+
+![Pie chart of five movie genres](phase1/pie.png)
 
 I chose the column chart to test whether adding a scale would help.
 
